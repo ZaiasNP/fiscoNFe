@@ -1,0 +1,85 @@
+<?xml version="1.0"?>
+<GerarNfseEnvio xmlns="http://www.betha.com.br/e-nota-contribuinte-ws">
+		<Rps>
+		<InfDeclaracaoPrestacaoServico Id="lote">
+		<Rps>
+		<IdentificacaoRps>
+		<Numero>23</Numero>
+		<Serie>A1</Serie>
+		<Tipo>1</Tipo>
+		</IdentificacaoRps>
+		<DataEmissao>2022-05-30</DataEmissao>
+		<Status>1</Status>
+		</Rps>
+		<Competencia>2014-12-01</Competencia>
+		<Servico>
+		<Valores>
+		<ValorServicos>100</ValorServicos>
+		<ValorDeducoes>0</ValorDeducoes>
+		<ValorPis>0</ValorPis>
+		<ValorCofins>0</ValorCofins>
+		<ValorInss>0</ValorInss>
+		<ValorIr>0</ValorIr>
+		<ValorCsll>0</ValorCsll>
+		<OutrasRetencoes>0</OutrasRetencoes>
+		<DescontoIncondicionado>0</DescontoIncondicionado>
+		<DescontoCondicionado>0</DescontoCondicionado>	
+		</Valores>
+		<IssRetido>2</IssRetido>
+		<ItemListaServico>0702</ItemListaServico>
+		<CodigoTributacaoMunicipio>2525</CodigoTributacaoMunicipio>
+		<Discriminacao>Prog.</Discriminacao>
+		<CodigoMunicipio>4204608</CodigoMunicipio>
+		<ExigibilidadeISS>1</ExigibilidadeISS>
+		<MunicipioIncidencia>4204608</MunicipioIncidencia>
+		</Servico>
+		<Prestador>
+		<CpfCnpj>
+		<Cnpj>45111111111100</Cnpj>
+		</CpfCnpj>
+		<InscricaoMunicipal>123498</InscricaoMunicipal>
+		</Prestador>
+		<Tomador>
+		<IdentificacaoTomador>
+		<CpfCnpj>
+		<Cnpj>83787494000123</Cnpj>
+		</CpfCnpj>						
+		</IdentificacaoTomador>
+		<RazaoSocial>INSTITUICAO FINANCEIRA</RazaoSocial>
+		<Endereco>
+		<Endereco>AV. 7 DE SETEMBRO</Endereco>
+		<Numero>1505</Numero>
+		<Complemento>AO LADO DO JOAO AUTOMOVEIS</Complemento>
+		<Bairro>CENTRO</Bairro>
+		<CodigoMunicipio>4201406</CodigoMunicipio>
+		<Uf>SC</Uf>
+		<Cep>88900000</Cep>
+		</Endereco>
+		<Contato>
+		<Telefone>4835220026</Telefone>
+		<Email>bergman@tsmail.com</Email>
+		</Contato>
+		</Tomador>
+		<Intermediario>
+		<IdentificacaoIntermediario>
+		<CpfCnpj>
+		<Cnpj>06410987065144</Cnpj>
+		</CpfCnpj>
+		<InscricaoMunicipal>22252</InscricaoMunicipal>				
+		</IdentificacaoIntermediario>
+		<RazaoSocial>CONSTRUTORA TERRA FIRME</RazaoSocial>
+		</Intermediario>
+		<ConstrucaoCivil>
+		<CodigoObra>142</CodigoObra>
+		<Art>1/2014</Art>
+		</ConstrucaoCivil>
+		<RegimeEspecialTributacao>3</RegimeEspecialTributacao>
+		<OptanteSimplesNacional>2</OptanteSimplesNacional>
+		<IncentivoFiscal>2</IncentivoFiscal>
+		</InfDeclaracaoPrestacaoServico>
+		</Rps>
+		<ds:Signature xmlns:ds="http://www.w3.org/2000/09/xmldsig#">
+  <ds:SignedInfo><ds:CanonicalizationMethod Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#"/>
+    <ds:SignatureMethod Algorithm="http://www.w3.org/2000/09/xmldsig#rsa-sha1"/>
+  <ds:Reference URI=""><ds:Transforms><ds:Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature"/><ds:Transform Algorithm="http://www.w3.org/TR/2001/REC-xml-c14n-20010315"/></ds:Transforms><ds:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha1"/><ds:DigestValue>OSjBwYZ579ucM1EpLUjgi1XcLwA=</ds:DigestValue></ds:Reference></ds:SignedInfo><ds:SignatureValue>JW+duz0d3exJ9bD9SLdKTXwZP95M6YktvOmn0CLNh5HWEYbg45wNtoa/4yYGDaFNgF90KxofxrV6GVcGy75VBZDUcyDUzU/r0nNoAMLSIn9tvAR2ESZEEJHKDQn60YG/xG6OEJe4OlifM4PIDc2lV0oyu+5gSG/OnpD38RgqMmQTL0FjXt2XJtw2JVml7q1RTm6smvtpvPoH0wIu6QDRhLkcXlBRkdf8JgPqKyHOxLSJ55NrcZWvG9+RUnkS/pRqwmNdOySAGapBw0DiVMf8biSTEu86LjcLFQv0UipVto6F4vm44M36Jnz4GX+Y5LQuLMhCPzCSggY3kHK/osxS9A==</ds:SignatureValue>
+<ds:KeyInfo><ds:X509Data><ds:X509Certificate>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</ds:X509Certificate></ds:X509Data></ds:KeyInfo></ds:Signature></GerarNfseEnvio>

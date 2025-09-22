@@ -1,0 +1,37 @@
+<nfeProc versao="4.00" xmlns="http://www.portalfiscal.inf.br/nfe"><NFe><infNFe Id="NFe52230204545387000112550020009129891766681536" versao="4.00"><ide><cUF>52</cUF><cNF>76668153</cNF><natOp>VENDA DE MERCADORIA</natOp><mod>55</mod><serie>2</serie><nNF>912989</nNF><dhEmi>2023-02-06T11:14:26-03:00</dhEmi><dhSaiEnt>2023-02-06T11:14:26-03:00</dhSaiEnt><tpNF>1</tpNF><idDest>1</idDest><cMunFG>5208707</cMunFG><tpImp>1</tpImp><tpEmis>1</tpEmis><cDV>6</cDV><tpAmb>1</tpAmb><finNFe>1</finNFe><indFinal>0</indFinal><indPres>1</indPres><indIntermed>0</indIntermed><procEmi>0</procEmi><verProc>4.00</verProc></ide><emit><CNPJ>04545387000112</CNPJ><xNome>SO INJECAO DISTRIBUIDORA LTDA ME</xNome><xFant>SO INJECAO</xFant><enderEmit><xLgr>AV. DAS BANDEIRAS</xLgr><nro>472</nro><xCpl>QD 16 LT 10</xCpl><xBairro>VILA MAUA</xBairro><cMun>5208707</cMun><xMun>GOIANIA</xMun><UF>GO</UF><CEP>74323100</CEP><cPais>1058</cPais><xPais>BRASIL</xPais><fone>6232875656</fone></enderEmit><IE>103408568</IE><CRT>3</CRT></emit><dest><CNPJ>43646493000144</CNPJ><xNome>MARIA EDUARDA DE FARIAS E SOUSA 70658511173</xNome><enderDest><xLgr>RUA TV8</xLgr><nro>S/N</nro><xCpl>QUADRA 07;LOTE 11</xCpl><xBairro>LOTEAMENTO TROPICAL VERDE</xBairro><cMun>5208707</cMun><xMun>GOIANIA</xMun><UF>GO</UF><CEP>74483609</CEP><cPais>1058</cPais><xPais>BRASIL</xPais><fone>6286360905</fone></enderDest><indIEDest>1</indIEDest><IE>108692981</IE></dest><det nItem="1"><prod><cProd>29971</cProd><cEAN>7891579905000</cEAN><xProd>BOMB COMB MECANICA BMW6510</xProd><NCM>84133010</NCM><cBenef>GO821005</cBenef><CFOP>5102</CFOP><uCom>PC</uCom><qCom>1.0000</qCom><vUnCom>97.7700000000</vUnCom><vProd>97.77</vProd><cEANTrib>7891579905000</cEANTrib><uTrib>PC</uTrib><qTrib>1.0000</qTrib><vUnTrib>97.7700000000</vUnTrib><indTot>1</indTot></prod><imposto><ICMS><ICMS20><orig>0</orig><CST>20</CST><modBC>0</modBC><pRedBC>64.71</pRedBC><vBC>63.27</vBC><pICMS>17.00</pICMS><vICMS>10.76</vICMS></ICMS20></ICMS><PIS><PISNT><CST>04</CST></PISNT></PIS><COFINS><COFINSNT><CST>04</CST></COFINSNT></COFINS></imposto><infAdProd>BMW6510 BOMB COMB MECANICA BMW6510</infAdProd></det><total><ICMSTot><vBC>63.27</vBC><vICMS>10.76</vICMS><vICMSDeson>0.00</vICMSDeson><vFCPUFDest>0.00</vFCPUFDest><vICMSUFDest>0.00</vICMSUFDest><vICMSUFRemet>0.00</vICMSUFRemet><vFCP>0.00</vFCP><vBCST>0.00</vBCST><vST>0.00</vST><vFCPST>0.00</vFCPST><vFCPSTRet>0.00</vFCPSTRet><vProd>97.77</vProd><vFrete>0.00</vFrete><vSeg>0.00</vSeg><vDesc>0.00</vDesc><vII>0.00</vII><vIPI>0.00</vIPI><vIPIDevol>0.00</vIPIDevol><vPIS>0.00</vPIS><vCOFINS>0.00</vCOFINS><vOutro>0.00</vOutro><vNF>97.77</vNF></ICMSTot></total><transp><modFrete>9</modFrete><vol><qVol>00000</qVol><esp>XXXXXX</esp><marca>XXXXXX</marca><nVol>XXXXXX</nVol><pesoL>0.000</pesoL><pesoB>0.000</pesoB></vol></transp><pag><detPag><indPag>0</indPag><tPag>01</tPag><vPag>97.77</vPag></detPag></pag><infAdic><infCpl>VAL. APROX. DOS TRIBUTOS R$ 29.45 (30.12%) FONTE: IBPT || || REDUCAO DE BASE DE CALCULO CONFORME ART 8 INC 8 ANEXO 9 RCTE GO || N TARE 001-0129/GSF|| VENDA : 2704664|| FORMA PGTO : CARTAO|| CONDICAO PGTO : C/ CARTAO DEBITO (CARTAO R$ 97,77) || VENDEDOR : WANDERSON LUIZ REZENDE MATEUS||</infCpl></infAdic><infRespTec><CNPJ>13142532000105</CNPJ><xContato>Metaprime Sistema Ltda</xContato><email>atendimento@metaprime.com.br</email><fone>6230880005</fone></infRespTec></infNFe><Signature xmlns="http://www.w3.org/2000/09/xmldsig#"><SignedInfo><CanonicalizationMethod Algorithm="http://www.w3.org/TR/2001/REC-xml-c14n-20010315" /><SignatureMethod Algorithm="http://www.w3.org/2000/09/xmldsig#rsa-sha1" /><Reference URI="#NFe52230204545387000112550020009129891766681536"><Transforms><Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature" /><Transform Algorithm="http://www.w3.org/TR/2001/REC-xml-c14n-20010315" /></Transforms><DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha1" /><DigestValue>owZTyjelX5eW21btlo9WbecYB94=</DigestValue></Reference></SignedInfo><SignatureValue>HfwnB8QAf/G+MiaaunZXBrVjNQzUOflN38uw5USudZbXWsJO610tWW/FLHEHtczy6W4dKVWiwh/Z
+HZxurzSrSoUoZXbEvcrXRYGyaKJaDJPb8u3YLvJWXzxMWv0V5fDXBiRs5qmu2raRJOIaf/pZzP06
+6zl7G9UJcOH9juOjaXCZMInK6Wqa48niv/0ORrzEyG1sCeSVeeB0bXGCuaJEyQjG1jFONDE3inBi
+6lfQRZ1tKVibdibH/Wl/nZDzfnwjgpIEl1OxCM4WS22IZR3DDESgmwWbazPomC8nWEl85TlwU8sl
+GTdRQH8GMp0nCx4FIp99bAB7Kw21wYEQVmnDVQ==</SignatureValue><KeyInfo><X509Data><X509Certificate>MIIHPDCCBSSgAwIBAgIIEd4jARdmKegwDQYJKoZIhvcNAQELBQAwWTELMAkGA1UEBhMCQlIxEzAR
+BgNVBAoTCklDUC1CcmFzaWwxFTATBgNVBAsTDEFDIFNPTFVUSSB2NTEeMBwGA1UEAxMVQUMgU09M
+VVRJIE11bHRpcGxhIHY1MB4XDTIzMDExNzE5MzkwMFoXDTI0MDExNzE5MzkwMFowgeIxCzAJBgNV
+BAYTAkJSMRMwEQYDVQQKEwpJQ1AtQnJhc2lsMQswCQYDVQQIEwJHTzEQMA4GA1UEBxMHR29pYW5p
+YTEeMBwGA1UECxMVQUMgU09MVVRJIE11bHRpcGxhIHY1MRcwFQYDVQQLEw4wOTQ2MTY0NzAwMDE5
+NTETMBEGA1UECxMKUHJlc2VuY2lhbDEaMBgGA1UECxMRQ2VydGlmaWNhZG8gUEogQTExNTAzBgNV
+BAMTLFNPIElOSkVDQU8gRElTVFJJQlVJRE9SQSBMVERBOjA0NTQ1Mzg3MDAwMTEyMIIBIjANBgkq
+hkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAzL/EdVJXrjG5ILFnOaKU2WQoOLtQN02HjrtReI6JkCr6
+Wbjid+SWahSRsnKWCevbQk+i++UvnT+ihhnCH3+ZtIiADptjgPDGITlAOAv+FQ62Bnt/liS239fG
+OUR+7yzh9vcBcjrBQlQKIw9loO9nso4Oxw4Zi8oVMbSciXbr1aS31g/Y5iajDP3YNc362VZsUEKu
+RCaOX93psd0C4Ti6F4Llnc2Ey+qszPGxSI0q23M1bmydZ7uDnw4QIMOZTtRrJPUwsSRetE0MQS8r
+Ene36lCwZLYRPfDZDdkW8rtyjTOL/kNreNZDmbeaeGKtiy0S5lxgdFSsh4S3GwQhqDheDwIDAQAB
+o4ICfDCCAngwCQYDVR0TBAIwADAfBgNVHSMEGDAWgBTFUu0lgAnfnILIn0fG3bRfMd25sTBUBggr
+BgEFBQcBAQRIMEYwRAYIKwYBBQUHMAKGOGh0dHA6Ly9jY2QuYWNzb2x1dGkuY29tLmJyL2xjci9h
+Yy1zb2x1dGktbXVsdGlwbGEtdjUucDdiMIG3BgNVHREEga8wgayBE3RpQHNvaW5qZWNhby5jb20u
+YnKgJwYFYEwBAwKgHhMcUkVSSVNPTiBNT05URUlSTyBERSBPTElWRUlSQaAZBgVgTAEDA6AQEw4w
+NDU0NTM4NzAwMDExMqA4BgVgTAEDBKAvEy0yMTA5MTk4MDkxMDYxNTQ3MTkxMDAwMDAwMDAwMDAw
+MDAwMDAwMDAwMDAwMDCgFwYFYEwBAwegDhMMMDAwMDAwMDAwMDAwMF0GA1UdIARWMFQwUgYGYEwB
+AgEmMEgwRgYIKwYBBQUHAgEWOmh0dHA6Ly9jY2QuYWNzb2x1dGkuY29tLmJyL2RvY3MvZHBjLWFj
+LXNvbHV0aS1tdWx0aXBsYS5wZGYwHQYDVR0lBBYwFAYIKwYBBQUHAwIGCCsGAQUFBwMEMIGMBgNV
+HR8EgYQwgYEwPqA8oDqGOGh0dHA6Ly9jY2QuYWNzb2x1dGkuY29tLmJyL2xjci9hYy1zb2x1dGkt
+bXVsdGlwbGEtdjUuY3JsMD+gPaA7hjlodHRwOi8vY2NkMi5hY3NvbHV0aS5jb20uYnIvbGNyL2Fj
+LXNvbHV0aS1tdWx0aXBsYS12NS5jcmwwHQYDVR0OBBYEFLx6pddQocpokph4QVNhgg3HrsYWMA4G
+A1UdDwEB/wQEAwIF4DANBgkqhkiG9w0BAQsFAAOCAgEAlv3JmAiM2Rb6mva+/emn7jSG74aCoDRo
+7H9MrB0cC3g+s6l98HJz2hvVXX1/ftXZPbulKHuuCMlpKzCbdakuLPyEE+yvQa8m8OPPrsgTcXV6
+L41nPakFnqu4gA0t39plM3aQrHh3nH7dNCguzmDFbx8Pil4a3TOqCpXHp9jQMbpsS//jHVk9kzg7
+nDN9KCJLC2lcMMbeoKKgMc0u56Y68R0kVqkBeRQ28QrDjz0PH7fpfC0KJ0CQ1ALdtv/beI8nuesP
+ojkFrCI+cs5xk18XNR5aElknR0pkjo0IItRgxXqrAQnCqRdZf2HhPTIIeH1Jg3RSfPBWxN1YebUK
+QyXXhX+U3DPhYkSPdJLzUvF8j6/vd6B5zEb4hbYcxYyzJwsAt0sVO4+umEzRfPILih2QcTmnMxfk
+9PtLiLcDgH0QlV2kgVKvHpqHg5IUjzplF2Sk3DtK9Z1zCGaB5jeECyoM4PlyQ52oW3FqKP4lZF9S
+5kOc7wLz5uLMCB38sp2kAOYD5+Otcb5Vn5341jHqvIjn4cyxcA8CT9tpLwSo1fADhXR/eAB2iVAP
+DKH0FqfPXPlbTPkwIMSTmlR17nKEQ8CafcbeBQqLaSW1N4KxIJi9dT67u1NxQtkszzhUJcLqok71
+ToZyqW8jKqUKCdlutcIjXCfqiZiZiNCJZpCbx2HetTg=</X509Certificate></X509Data></KeyInfo></Signature></NFe><protNFe versao="4.00"><infProt Id="ID152235968446517"><tpAmb>1</tpAmb><verAplic>0.0.1</verAplic><chNFe>52230204545387000112550020009129891766681536</chNFe><dhRecbto>2023-02-06T11:14:29-03:00</dhRecbto><nProt>152235968446517</nProt><digVal>owZTyjelX5eW21btlo9WbecYB94=</digVal><cStat>100</cStat><xMotivo>Autorizado o uso da NF-e</xMotivo></infProt></protNFe></nfeProc>
